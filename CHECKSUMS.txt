@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+1469d2b0057ca78a36b2953a5bf9aa8b7e985c88b07b07fc86458ffe7751e1f1  sc_3d_modeling_recommended_win_lin_v1.0.0.zip
+7a31607b97577e8be88fcef85873a367ae3f3eb1de3659f0cd31d199a071bf14  install_3d_modeling_recommended.ps1
